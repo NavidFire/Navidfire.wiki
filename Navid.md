@@ -1,3 +1,3 @@
-
-**به نام خدا **
-**تلگرام @N_A_W_I_D**
+`In The Name Of God`
+**Navid**
+![](https://www.instagram.com/p/BQnQVoFhY3Y/)
